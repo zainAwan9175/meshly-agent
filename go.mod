@@ -18,3 +18,8 @@ require (
 	go.uber.org/zap v1.28.0 // indirect
 	golang.org/x/sync v0.23.0 // indirect
 )
+
+// Fork only: the control plane code this needs is in devweekends/meshly-control-plane
+// PRs #3 and #4, not merged yet. Once they are, drop this line and run:
+// go get github.com/devweekends/meshly-control-plane@main && go mod tidy
+replace github.com/devweekends/meshly-control-plane => github.com/zainAwan9175/meshly-control-plane v0.0.0-20261224194612-150284299a63
